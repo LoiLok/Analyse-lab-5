@@ -1,0 +1,639 @@
+{
+  "n": 850,
+  "seed": 42,
+  "restarts": 3,
+  "features": 6,
+  "python": "3.13.9",
+  "rows": [
+    {
+      "algorithm": "kmeans",
+      "k": 3,
+      "noise": 0,
+      "error": 3.5300700755787306,
+      "objective": 3000.559564241921,
+      "iterations": 15,
+      "seconds": 0.036344199907034636
+    },
+    {
+      "algorithm": "kmedoids",
+      "k": 3,
+      "noise": 0,
+      "error": 4.461966880450082,
+      "objective": 1385.8221461505207,
+      "iterations": 4,
+      "seconds": 0.06683829985558987
+    },
+    {
+      "algorithm": "kmeans",
+      "k": 4,
+      "noise": 0,
+      "error": 2.817739052696347,
+      "objective": 2395.078194791895,
+      "iterations": 33,
+      "seconds": 0.0267815999686718
+    },
+    {
+      "algorithm": "kmedoids",
+      "k": 4,
+      "noise": 0,
+      "error": 3.1770232755411856,
+      "objective": 1249.1134282477897,
+      "iterations": 8,
+      "seconds": 0.05726239993236959
+    },
+    {
+      "algorithm": "kmeans",
+      "k": 5,
+      "noise": 0,
+      "error": 2.4998947596225984,
+      "objective": 2124.9105456792086,
+      "iterations": 17,
+      "seconds": 0.025960899889469147
+    },
+    {
+      "algorithm": "kmedoids",
+      "k": 5,
+      "noise": 0,
+      "error": 2.9425728729847185,
+      "objective": 1260.0094690215872,
+      "iterations": 3,
+      "seconds": 0.02095289994031191
+    },
+    {
+      "algorithm": "kmeans",
+      "k": 6,
+      "noise": 0,
+      "error": 2.2500157874754594,
+      "objective": 1912.5134193541403,
+      "iterations": 22,
+      "seconds": 0.025272300001233816
+    },
+    {
+      "algorithm": "kmedoids",
+      "k": 6,
+      "noise": 0,
+      "error": 2.6001844132275447,
+      "objective": 1162.742221367125,
+      "iterations": 4,
+      "seconds": 0.022214700002223253
+    },
+    {
+      "algorithm": "kmeans",
+      "k": 7,
+      "noise": 0,
+      "error": 2.0840886475482607,
+      "objective": 1771.4753504160217,
+      "iterations": 26,
+      "seconds": 0.037319800117984414
+    },
+    {
+      "algorithm": "kmedoids",
+      "k": 7,
+      "noise": 0,
+      "error": 2.3949993144679738,
+      "objective": 1139.7884731074669,
+      "iterations": 4,
+      "seconds": 0.029966099886223674
+    },
+    {
+      "algorithm": "kmeans",
+      "k": 8,
+      "noise": 0,
+      "error": 1.9473584643775919,
+      "objective": 1655.254694720953,
+      "iterations": 39,
+      "seconds": 0.06343919993378222
+    },
+    {
+      "algorithm": "kmedoids",
+      "k": 8,
+      "noise": 0,
+      "error": 2.3926130158430943,
+      "objective": 1073.7313962047863,
+      "iterations": 4,
+      "seconds": 0.03134789993055165
+    },
+    {
+      "algorithm": "kmeans",
+      "k": 9,
+      "noise": 0,
+      "error": 1.8424914732302387,
+      "objective": 1566.1177522457028,
+      "iterations": 34,
+      "seconds": 0.05197139992378652
+    },
+    {
+      "algorithm": "kmedoids",
+      "k": 9,
+      "noise": 0,
+      "error": 2.2023393368927136,
+      "objective": 1062.2667297147614,
+      "iterations": 4,
+      "seconds": 0.018359999870881438
+    },
+    {
+      "algorithm": "kmeans",
+      "k": 3,
+      "noise": 0.01,
+      "error": 3.4784168627505196,
+      "objective": 2956.654333337942,
+      "iterations": 17,
+      "seconds": 0.014677300117909908
+    },
+    {
+      "algorithm": "kmedoids",
+      "k": 3,
+      "noise": 0.01,
+      "error": 3.8121827430472064,
+      "objective": 1361.4277921070516,
+      "iterations": 5,
+      "seconds": 0.028670200146734715
+    },
+    {
+      "algorithm": "kmeans",
+      "k": 4,
+      "noise": 0.01,
+      "error": 2.8932286378994396,
+      "objective": 2459.244342214524,
+      "iterations": 16,
+      "seconds": 0.019504399970173836
+    },
+    {
+      "algorithm": "kmedoids",
+      "k": 4,
+      "noise": 0.01,
+      "error": 3.1198317391120445,
+      "objective": 1272.0577480915954,
+      "iterations": 5,
+      "seconds": 0.022041199961677194
+    },
+    {
+      "algorithm": "kmeans",
+      "k": 5,
+      "noise": 0.01,
+      "error": 2.566611940231054,
+      "objective": 2181.6201491963957,
+      "iterations": 19,
+      "seconds": 0.024758100043982267
+    },
+    {
+      "algorithm": "kmedoids",
+      "k": 5,
+      "noise": 0.01,
+      "error": 3.0173670105858004,
+      "objective": 1195.2394246795516,
+      "iterations": 4,
+      "seconds": 0.022940200055018067
+    },
+    {
+      "algorithm": "kmeans",
+      "k": 6,
+      "noise": 0.01,
+      "error": 2.359136333645552,
+      "objective": 2005.265883598719,
+      "iterations": 11,
+      "seconds": 0.028971699997782707
+    },
+    {
+      "algorithm": "kmedoids",
+      "k": 6,
+      "noise": 0.01,
+      "error": 2.9525570576708198,
+      "objective": 1155.1996886597046,
+      "iterations": 9,
+      "seconds": 0.028895500116050243
+    },
+    {
+      "algorithm": "kmeans",
+      "k": 7,
+      "noise": 0.01,
+      "error": 2.1819813628018467,
+      "objective": 1854.6841583815697,
+      "iterations": 22,
+      "seconds": 0.04102480015717447
+    },
+    {
+      "algorithm": "kmedoids",
+      "k": 7,
+      "noise": 0.01,
+      "error": 2.491336290147477,
+      "objective": 1138.3334178370983,
+      "iterations": 4,
+      "seconds": 0.01960269990377128
+    },
+    {
+      "algorithm": "kmeans",
+      "k": 8,
+      "noise": 0.01,
+      "error": 2.0295866314889532,
+      "objective": 1725.1486367656103,
+      "iterations": 32,
+      "seconds": 0.04355810000561178
+    },
+    {
+      "algorithm": "kmedoids",
+      "k": 8,
+      "noise": 0.01,
+      "error": 2.404234947645704,
+      "objective": 1106.1745189702797,
+      "iterations": 4,
+      "seconds": 0.01996190007776022
+    },
+    {
+      "algorithm": "kmeans",
+      "k": 9,
+      "noise": 0.01,
+      "error": 1.9253896531853325,
+      "objective": 1636.5812052075325,
+      "iterations": 15,
+      "seconds": 0.03496989980340004
+    },
+    {
+      "algorithm": "kmedoids",
+      "k": 9,
+      "noise": 0.01,
+      "error": 2.1580000465156712,
+      "objective": 1061.7370379703,
+      "iterations": 3,
+      "seconds": 0.016150400042533875
+    },
+    {
+      "algorithm": "kmeans",
+      "k": 3,
+      "noise": 0.03,
+      "error": 3.613268479000146,
+      "objective": 3071.278207150124,
+      "iterations": 7,
+      "seconds": 0.02346249995753169
+    },
+    {
+      "algorithm": "kmedoids",
+      "k": 3,
+      "noise": 0.03,
+      "error": 3.7891345152588216,
+      "objective": 1389.023219141932,
+      "iterations": 3,
+      "seconds": 0.032998899929225445
+    },
+    {
+      "algorithm": "kmeans",
+      "k": 4,
+      "noise": 0.03,
+      "error": 3.034977238549661,
+      "objective": 2579.7306527672117,
+      "iterations": 41,
+      "seconds": 0.04425799986347556
+    },
+    {
+      "algorithm": "kmedoids",
+      "k": 4,
+      "noise": 0.03,
+      "error": 3.275987825120721,
+      "objective": 1295.2306740171048,
+      "iterations": 4,
+      "seconds": 0.037412900011986494
+    },
+    {
+      "algorithm": "kmeans",
+      "k": 5,
+      "noise": 0.03,
+      "error": 2.716631215197839,
+      "objective": 2309.136532918163,
+      "iterations": 20,
+      "seconds": 0.03300009993836284
+    },
+    {
+      "algorithm": "kmedoids",
+      "k": 5,
+      "noise": 0.03,
+      "error": 3.147622614346048,
+      "objective": 1222.5013030588652,
+      "iterations": 5,
+      "seconds": 0.02211460005491972
+    },
+    {
+      "algorithm": "kmeans",
+      "k": 6,
+      "noise": 0.03,
+      "error": 2.4822669364934646,
+      "objective": 2109.926896019445,
+      "iterations": 24,
+      "seconds": 0.03539799991995096
+    },
+    {
+      "algorithm": "kmedoids",
+      "k": 6,
+      "noise": 0.03,
+      "error": 2.9367479428432146,
+      "objective": 1196.2990986314583,
+      "iterations": 5,
+      "seconds": 0.037795300129801035
+    },
+    {
+      "algorithm": "kmeans",
+      "k": 7,
+      "noise": 0.03,
+      "error": 2.307557596153465,
+      "objective": 1961.4239567304453,
+      "iterations": 23,
+      "seconds": 0.041362399933859706
+    },
+    {
+      "algorithm": "kmedoids",
+      "k": 7,
+      "noise": 0.03,
+      "error": 2.803636738656247,
+      "objective": 1155.904143647446,
+      "iterations": 5,
+      "seconds": 0.02146720001474023
+    },
+    {
+      "algorithm": "kmeans",
+      "k": 8,
+      "noise": 0.03,
+      "error": 2.18747361121118,
+      "objective": 1859.3525695295032,
+      "iterations": 12,
+      "seconds": 0.0339007000438869
+    },
+    {
+      "algorithm": "kmedoids",
+      "k": 8,
+      "noise": 0.03,
+      "error": 2.4066805024913482,
+      "objective": 1133.600862712495,
+      "iterations": 5,
+      "seconds": 0.034411999862641096
+    },
+    {
+      "algorithm": "kmeans",
+      "k": 9,
+      "noise": 0.03,
+      "error": 2.0412386074183555,
+      "objective": 1735.0528163056022,
+      "iterations": 38,
+      "seconds": 0.05539559992030263
+    },
+    {
+      "algorithm": "kmedoids",
+      "k": 9,
+      "noise": 0.03,
+      "error": 2.3304422264723894,
+      "objective": 1091.3269929646622,
+      "iterations": 3,
+      "seconds": 0.03704309999011457
+    },
+    {
+      "algorithm": "kmeans",
+      "k": 3,
+      "noise": 0.05,
+      "error": 3.820640133294471,
+      "objective": 3247.5441133003005,
+      "iterations": 17,
+      "seconds": 0.0379381999373436
+    },
+    {
+      "algorithm": "kmedoids",
+      "k": 3,
+      "noise": 0.05,
+      "error": 4.263453485317802,
+      "objective": 1436.4951763435263,
+      "iterations": 3,
+      "seconds": 0.06585030001588166
+    },
+    {
+      "algorithm": "kmeans",
+      "k": 4,
+      "noise": 0.05,
+      "error": 3.209058280377234,
+      "objective": 2727.699538320649,
+      "iterations": 15,
+      "seconds": 0.019540299894288182
+    },
+    {
+      "algorithm": "kmedoids",
+      "k": 4,
+      "noise": 0.05,
+      "error": 3.4148029306097114,
+      "objective": 1324.5849368690247,
+      "iterations": 6,
+      "seconds": 0.03168310015462339
+    },
+    {
+      "algorithm": "kmeans",
+      "k": 5,
+      "noise": 0.05,
+      "error": 2.892511981215975,
+      "objective": 2458.6351840335788,
+      "iterations": 27,
+      "seconds": 0.028540800092741847
+    },
+    {
+      "algorithm": "kmedoids",
+      "k": 5,
+      "noise": 0.05,
+      "error": 3.186962265105897,
+      "objective": 1287.7586367150234,
+      "iterations": 4,
+      "seconds": 0.04394030012190342
+    },
+    {
+      "algorithm": "kmeans",
+      "k": 6,
+      "noise": 0.05,
+      "error": 2.636587815985731,
+      "objective": 2241.0996435878715,
+      "iterations": 18,
+      "seconds": 0.03775090002454817
+    },
+    {
+      "algorithm": "kmedoids",
+      "k": 6,
+      "noise": 0.05,
+      "error": 3.103224747153667,
+      "objective": 1246.311029599607,
+      "iterations": 2,
+      "seconds": 0.031049000099301338
+    },
+    {
+      "algorithm": "kmeans",
+      "k": 7,
+      "noise": 0.05,
+      "error": 2.4724230573151824,
+      "objective": 2101.559598717905,
+      "iterations": 18,
+      "seconds": 0.031813699984923005
+    },
+    {
+      "algorithm": "kmedoids",
+      "k": 7,
+      "noise": 0.05,
+      "error": 2.927665170833322,
+      "objective": 1209.8586467648747,
+      "iterations": 6,
+      "seconds": 0.039627799997106194
+    },
+    {
+      "algorithm": "kmeans",
+      "k": 8,
+      "noise": 0.05,
+      "error": 2.3290789114281627,
+      "objective": 1979.7170747139385,
+      "iterations": 41,
+      "seconds": 0.04858210007660091
+    },
+    {
+      "algorithm": "kmedoids",
+      "k": 8,
+      "noise": 0.05,
+      "error": 2.8168982367770052,
+      "objective": 1169.3527121826464,
+      "iterations": 4,
+      "seconds": 0.030500200111418962
+    },
+    {
+      "algorithm": "kmeans",
+      "k": 9,
+      "noise": 0.05,
+      "error": 2.1991658316195983,
+      "objective": 1869.2909568766586,
+      "iterations": 27,
+      "seconds": 0.04260110016912222
+    },
+    {
+      "algorithm": "kmedoids",
+      "k": 9,
+      "noise": 0.05,
+      "error": 2.7752644601989624,
+      "objective": 1151.9061596404317,
+      "iterations": 3,
+      "seconds": 0.01680000009946525
+    },
+    {
+      "algorithm": "kmeans",
+      "k": 3,
+      "noise": 0.1,
+      "error": 4.25119055039278,
+      "objective": 3613.5119678338624,
+      "iterations": 18,
+      "seconds": 0.024425500072538853
+    },
+    {
+      "algorithm": "kmedoids",
+      "k": 3,
+      "noise": 0.1,
+      "error": 4.535048706287673,
+      "objective": 1488.0392755575056,
+      "iterations": 6,
+      "seconds": 0.05657260003499687
+    },
+    {
+      "algorithm": "kmeans",
+      "k": 4,
+      "noise": 0.1,
+      "error": 3.6243642627530606,
+      "objective": 3080.7096233401016,
+      "iterations": 12,
+      "seconds": 0.019330200040712953
+    },
+    {
+      "algorithm": "kmedoids",
+      "k": 4,
+      "noise": 0.1,
+      "error": 3.8313220873919422,
+      "objective": 1393.1925500743805,
+      "iterations": 5,
+      "seconds": 0.038577600149437785
+    },
+    {
+      "algorithm": "kmeans",
+      "k": 5,
+      "noise": 0.1,
+      "error": 3.320161591090004,
+      "objective": 2822.1373524265036,
+      "iterations": 11,
+      "seconds": 0.03792520007118583
+    },
+    {
+      "algorithm": "kmedoids",
+      "k": 5,
+      "noise": 0.1,
+      "error": 3.6410455450341015,
+      "objective": 1338.688967643986,
+      "iterations": 5,
+      "seconds": 0.02955799992196262
+    },
+    {
+      "algorithm": "kmeans",
+      "k": 6,
+      "noise": 0.1,
+      "error": 3.0577496254789387,
+      "objective": 2599.087181657098,
+      "iterations": 12,
+      "seconds": 0.048891899874433875
+    },
+    {
+      "algorithm": "kmedoids",
+      "k": 6,
+      "noise": 0.1,
+      "error": 3.332237069519318,
+      "objective": 1296.2044190596578,
+      "iterations": 5,
+      "seconds": 0.03226369991898537
+    },
+    {
+      "algorithm": "kmeans",
+      "k": 7,
+      "noise": 0.1,
+      "error": 2.9088691943353515,
+      "objective": 2472.538815185049,
+      "iterations": 24,
+      "seconds": 0.044774899957701564
+    },
+    {
+      "algorithm": "kmedoids",
+      "k": 7,
+      "noise": 0.1,
+      "error": 3.421142836726286,
+      "objective": 1296.0446179368832,
+      "iterations": 3,
+      "seconds": 0.030215300153940916
+    },
+    {
+      "algorithm": "kmeans",
+      "k": 8,
+      "noise": 0.1,
+      "error": 2.75094996189856,
+      "objective": 2338.3074676137758,
+      "iterations": 31,
+      "seconds": 0.05677240015938878
+    },
+    {
+      "algorithm": "kmedoids",
+      "k": 8,
+      "noise": 0.1,
+      "error": 3.0530631929779424,
+      "objective": 1256.4627991631107,
+      "iterations": 4,
+      "seconds": 0.01761500001884997
+    },
+    {
+      "algorithm": "kmeans",
+      "k": 9,
+      "noise": 0.1,
+      "error": 2.6244925375812658,
+      "objective": 2230.818656944076,
+      "iterations": 23,
+      "seconds": 0.03335070004686713
+    },
+    {
+      "algorithm": "kmedoids",
+      "k": 9,
+      "noise": 0.1,
+      "error": 3.1209888298449977,
+      "objective": 1218.1306761209228,
+      "iterations": 5,
+      "seconds": 0.01958810002543032
+    }
+  ]
+}
